@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Theme Kit: accent color",
+    "description": "Choose the DeepSeek Harness accent color: pick one of the common preset swatches in Settings → General → Accent color, type any #RGB / #RRGGBB value, or open the system color palette. Light and dark palettes are derived from the chosen color and re-tint primary and send buttons, links, focus rings, selected borders, toast actions, document selection, the update badge and the active sidebar item. Follows Settings → General → Appearance. Turn the plugin off to restore the default blue accents."
+  }
+}

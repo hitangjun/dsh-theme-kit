@@ -1,0 +1,57 @@
+{
+  "name": "@hitangjun/dsh-theme-kit",
+  "version": "1.2.0",
+  "description": "Pick any accent color for the DeepSeek Harness Web GUI: a swatch board of common colors, a native color picker and a hex field, with light and dark palettes derived automatically.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "theme",
+    "accent-color",
+    "appearance"
+  ],
+  "scripts": {
+    "test": "node test/contract.test.mjs && node test/package.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "accent-config.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.zh.md",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.1.0",
+    "@deepseek-ai/schemastery": ">=3.18.5 <4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hitangjun/dsh-theme-kit.git"
+  },
+  "bugs": "https://github.com/hitangjun/dsh-theme-kit/issues",
+  "homepage": "https://github.com/hitangjun/dsh-theme-kit#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
